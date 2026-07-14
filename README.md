@@ -1,7 +1,7 @@
 <!-- Typing SVG -->
 <div align="center">
   <a href="https://github.com/Meshari-Alshahrani">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Meshari+Al-Shahrani;Software+Engineer+%7C+Security+%26+AI;Final-Year+CS+Student" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+Meshari+Al-Shahrani;Software+Engineer+%7C+Security+%26+AI;CS+Graduate+%7C+Open+to+Work+%F0%9F%9F%A2" alt="Typing SVG" />
   </a>
 </div>
 
@@ -15,12 +15,12 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 Final-year **Computer Science** student at **King Khalid University**, Abha, Saudi Arabia  
-- 🔭 Currently building **PhishGuard-AI** — an AI-powered phishing detection browser extension  
-- 📱 Also working on **DawaJard** — an Android medication management app integrated with SFDA APIs  
+- 🎓 **Computer Science** graduate — King Khalid University, Abha, Saudi Arabia  
+- 🛡️ Built **PhishGuard-AI** — an AI-powered browser extension for real-time phishing detection  
+- 💊 Built **DawaJard** — an Android medication management app integrated with SFDA APIs  
 - 🌱 Exploring **AI/ML**, **Cybersecurity**, and **Full-Stack Development**  
 - 💬 Ask me about **TypeScript**, **Browser Extensions**, **Android Dev**, or **Security**  
-- 📫 Reach me at: **[your-email@gmail.com]**
+- 📫 Reach me: **meshari.m.alshahrani@gmail.com**
 
 ---
 
@@ -73,8 +73,8 @@
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/meshari-alshahrani-3b3458419)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:meshari.m.alshahrani@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Meshari-Alshahrani)
 
 </div>
